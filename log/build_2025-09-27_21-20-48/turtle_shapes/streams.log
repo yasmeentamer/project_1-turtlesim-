@@ -1,0 +1,24 @@
+[3.281s] Invoking command in '/home/yasmeen/ros2_ws/src/turtle_shapes': PYTHONPATH=/home/yasmeen/ros2_ws/build/turtle_shapes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_shapes build --build-base /home/yasmeen/ros2_ws/build/turtle_shapes/build install --record /home/yasmeen/ros2_ws/build/turtle_shapes/install.log --single-version-externally-managed install_data
+[3.779s] running egg_info
+[3.783s] writing ../../build/turtle_shapes/turtle_shapes.egg-info/PKG-INFO
+[3.784s] writing dependency_links to ../../build/turtle_shapes/turtle_shapes.egg-info/dependency_links.txt
+[3.785s] writing entry points to ../../build/turtle_shapes/turtle_shapes.egg-info/entry_points.txt
+[3.786s] writing requirements to ../../build/turtle_shapes/turtle_shapes.egg-info/requires.txt
+[3.786s] writing top-level names to ../../build/turtle_shapes/turtle_shapes.egg-info/top_level.txt
+[3.792s] reading manifest file '../../build/turtle_shapes/turtle_shapes.egg-info/SOURCES.txt'
+[3.795s] writing manifest file '../../build/turtle_shapes/turtle_shapes.egg-info/SOURCES.txt'
+[3.796s] running build
+[3.796s] running build_py
+[3.797s] copying turtle_shapes/drawer.py -> /home/yasmeen/ros2_ws/build/turtle_shapes/build/lib/turtle_shapes
+[3.798s] running install
+[3.799s] running install_lib
+[3.801s] copying /home/yasmeen/ros2_ws/build/turtle_shapes/build/lib/turtle_shapes/drawer.py -> /home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages/turtle_shapes
+[3.805s] byte-compiling /home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages/turtle_shapes/drawer.py to drawer.cpython-310.pyc
+[3.810s] running install_data
+[3.811s] running install_egg_info
+[3.815s] removing '/home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages/turtle_shapes-0.0.0-py3.10.egg-info' (and everything under it)
+[3.818s] Copying ../../build/turtle_shapes/turtle_shapes.egg-info to /home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages/turtle_shapes-0.0.0-py3.10.egg-info
+[3.821s] running install_scripts
+[3.878s] Installing drawer script to /home/yasmeen/ros2_ws/install/turtle_shapes/lib/turtle_shapes
+[3.879s] writing list of installed files to '/home/yasmeen/ros2_ws/build/turtle_shapes/install.log'
+[3.928s] Invoked command in '/home/yasmeen/ros2_ws/src/turtle_shapes' returned '0': PYTHONPATH=/home/yasmeen/ros2_ws/build/turtle_shapes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_shapes build --build-base /home/yasmeen/ros2_ws/build/turtle_shapes/build install --record /home/yasmeen/ros2_ws/build/turtle_shapes/install.log --single-version-externally-managed install_data

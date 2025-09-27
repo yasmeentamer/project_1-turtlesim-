@@ -1,0 +1,17 @@
+[1.391s] Invoking command in '/home/yasmeen/ros2_ws/build/turtle_shapes': PYTHONPATH=/home/yasmeen/ros2_ws/build/turtle_shapes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yasmeen/ros2_ws/build/turtle_shapes/build --no-deps symlink_data
+[1.938s] running develop
+[2.176s] running egg_info
+[2.176s] writing turtle_shapes.egg-info/PKG-INFO
+[2.176s] writing dependency_links to turtle_shapes.egg-info/dependency_links.txt
+[2.177s] writing entry points to turtle_shapes.egg-info/entry_points.txt
+[2.177s] writing requirements to turtle_shapes.egg-info/requires.txt
+[2.177s] writing top-level names to turtle_shapes.egg-info/top_level.txt
+[2.179s] reading manifest file 'turtle_shapes.egg-info/SOURCES.txt'
+[2.180s] writing manifest file 'turtle_shapes.egg-info/SOURCES.txt'
+[2.183s] running build_ext
+[2.183s] Creating /home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages/turtle-shapes.egg-link (link to .)
+[2.184s] Installing drawer script to /home/yasmeen/ros2_ws/install/turtle_shapes/lib/turtle_shapes
+[2.184s] 
+[2.185s] Installed /home/yasmeen/ros2_ws/build/turtle_shapes
+[2.185s] running symlink_data
+[2.230s] Invoked command in '/home/yasmeen/ros2_ws/build/turtle_shapes' returned '0': PYTHONPATH=/home/yasmeen/ros2_ws/build/turtle_shapes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/yasmeen/ros2_ws/install/turtle_shapes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/yasmeen/ros2_ws/build/turtle_shapes/build --no-deps symlink_data

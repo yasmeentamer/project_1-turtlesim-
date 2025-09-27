@@ -1,0 +1,3 @@
+[console_scripts]
+drawer = turtle_shapes.drawer:main
+
